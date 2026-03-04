@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Protection Message</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      position: relative;
+      margin: 0;
+    }
+
+    h1 {
+      color: #333;
+      margin-bottom: 20px;
+      max-width: 600px;
+    }
+
+    button {
+      font-size: 18px;
+      padding: 10px 20px;
+      margin: 10px;
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    #yesBtn {
+      background-color: #4caf50;
+      color: white;
+    }
+
+    #noBtn {
+      background-color: #f44336;
+      color: white;
+    }
+
+    #response {
+      margin-top: 20px;
+      font-weight: bold;
+      color: #555;
+    }
+
+    /* Wolf image in top-right corner */
+    #wolf {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 150px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Make sure the image file is named 'wolf.png' and in the same folder as this HTML -->
+  <img id="wolf" src="wolf.png" alt="Wolf">
+  
+  <div>
+    <h1>Huzz! I'm here to protect you. Would you let me protect you?</h1>
+    <button id="yesBtn">Yes</button>
+    <button id="noBtn">No</button>
+    <div id="response"></div>
+  </div>
+
+  <script>
+    const response = document.getElementById('response');
+    document.getElementById('yesBtn').onclick = () => {
+      response.textContent = "Thank you! I promise to protect you always. 💖";
+    };
+    document.getElementById('noBtn').onclick = () => {
+      response.textContent = "That's okay! I respect your choice. 🌟";
+    };
+  </script>
+</body>
+</html>
